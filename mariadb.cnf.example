@@ -1,0 +1,15 @@
+# Файл с учётными данными для mysqldump и mariadb-check.
+# Скопируйте на каждый сервер:
+#   sudo mkdir -p /etc/sigur-automation
+#   sudo cp mariadb.cnf.example /etc/sigur-automation/mariadb.cnf
+#   sudo chmod 600 /etc/sigur-automation/mariadb.cnf
+#   sudo chown root:root /etc/sigur-automation/mariadb.cnf
+#
+# ВНИМАНИЕ: пароль хранится здесь в открытом виде.
+# Файл должен быть доступен только root (600).
+
+[client]
+user=sigur
+password=ВАШ_ПАРОЛЬ
+host=localhost
+port=3306
